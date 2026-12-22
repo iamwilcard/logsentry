@@ -1,0 +1,36 @@
+Dec  1 08:00:01 ubuntu-vm CRON[900]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec  1 08:01:12 ubuntu-vm sshd[1201]: Accepted password for alice from 192.168.1.10 port 54823 ssh2
+Dec  1 08:05:50 ubuntu-vm sshd[1208]: Failed password for bob from 192.168.1.11 port 46222 ssh2
+Dec  1 08:14:40 ubuntu-vm sshd[1202]: Accepted password for bob from 192.168.1.11 port 58342 ssh2
+Dec  1 08:17:01 ubuntu-vm CRON[955]: pam_unix(cron:session): session closed for user root
+Dec  1 08:20:05 ubuntu-vm sshd[1207]: Accepted publickey for alice from 192.168.1.10 port 51820 ssh2: RSA SHA256:fakefingerprint
+Dec  1 08:33:21 ubuntu-vm sshd[1209]: Failed password for charlie from 192.168.1.12 port 46050 ssh2
+Dec  1 08:42:09 ubuntu-vm sshd[1203]: Accepted password for charlie from 192.168.1.12 port 55258 ssh2
+Dec  1 08:50:33 ubuntu-vm sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec  1 09:00:15 ubuntu-vm sshd[1222]: Failed password for bob from 192.168.1.77 port 55589 ssh2
+Dec  1 09:05:31 ubuntu-vm sshd[1204]: Accepted password for alice from 192.168.1.10 port 54805 ssh2
+Dec  1 09:10:15 ubuntu-vm sshd[1210]: Failed password for diana from 192.168.1.13 port 56774 ssh2
+this line is corrupted ###
+Dec  1 09:12:40 ubuntu-vm sshd[1223]: Failed password for bob from 192.168.1.77 port 46100 ssh2
+Dec  1 09:15:00 ubuntu-vm systemd-logind[610]: New session 14 of user alice.
+Dec  1 09:20:10 ubuntu-vm sshd[1211]: Failed password for invalid user admin from 192.168.1.250 port 52000 ssh2
+Dec  1 09:20:10 ubuntu-vm sshd[1212]: Invalid user admin from 192.168.1.250 port 52000
+Dec  1 09:20:22 ubuntu-vm sshd[1213]: Failed password for root from 192.168.1.250 port 52001 ssh2
+Dec  1 09:20:31 ubuntu-vm sshd[1214]: Failed password for invalid user admin from 192.168.1.250 port 52002 ssh2
+Dec  1 09:20:31 ubuntu-vm sshd[1215]: Invalid user admin from 192.168.1.250 port 52002
+Dec  1 09:20:45 ubuntu-vm sshd[1216]: Failed password for root from 192.168.1.250 port 52003 ssh2
+Dec  1 09:20:58 ubuntu-vm sshd[1217]: Failed password for invalid user admin from 192.168.1.250 port 52004 ssh2
+Dec  1 09:20:58 ubuntu-vm sshd[1218]: Invalid user admin from 192.168.1.250 port 52004
+Dec  1 09:21:10 ubuntu-vm sshd[1219]: Failed password for root from 192.168.1.250 port 52005 ssh2
+Dec  1 09:21:25 ubuntu-vm sshd[1220]: Failed password for invalid user admin from 192.168.1.250 port 52006 ssh2
+Dec  1 09:21:25 ubuntu-vm sshd[1221]: Invalid user admin from 192.168.1.250 port 52006
+Dec  1 09:25:05 ubuntu-vm sshd[1224]: Failed password for bob from 192.168.1.77 port 43084 ssh2
+Dec  1 09:30:42 ubuntu-vm sshd[1205]: Accepted password for frank from 192.168.1.15 port 56640 ssh2
+Dec  1 09:38:30 ubuntu-vm sshd[1225]: Failed password for bob from 192.168.1.77 port 54633 ssh2
+Dec  1 09:40:05 ubuntu-vm sshd[1227]: Failed password for alice from 192.168.1.133 port 44646 ssh2
+
+Dec  1 09:40:18 ubuntu-vm sshd[1228]: Failed password for charlie from 192.168.1.133 port 42971 ssh2
+Dec  1 09:40:29 ubuntu-vm sshd[1229]: Failed password for diana from 192.168.1.133 port 57651 ssh2
+Dec  1 09:40:44 ubuntu-vm sshd[1230]: Failed password for frank from 192.168.1.133 port 41372 ssh2
+Dec  1 09:51:55 ubuntu-vm sshd[1226]: Failed password for bob from 192.168.1.77 port 49941 ssh2
+Dec  1 09:58:03 ubuntu-vm sshd[1206]: Accepted password for diana from 192.168.1.13 port 59247 ssh2

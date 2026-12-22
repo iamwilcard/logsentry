@@ -1,0 +1,16 @@
+[
+  {
+    "time": "2026-12-01 09:20:10",
+    "ip": "192.168.1.250",
+    "user": "admin",
+    "count": 7,
+    "rule": "brute_force"
+  },
+  {
+    "time": "2026-12-01 09:40:05",
+    "ip": "192.168.1.133",
+    "user": "alice,charlie,diana,frank",
+    "count": 4,
+    "rule": "password_spraying"
+  }
+]
